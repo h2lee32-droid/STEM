@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>Jumping Spiders</title>
+	<link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+	<!--------------------------------------------------------------------------------------------------->
+	<body>
+		<!-- Setting up the table -->
+		<table class="myTable">																				
+			<!-- 1st Row -->
+			<tr> 
+				<td rowspan="2" bgcolor="#2E5F7F" valign = "top" align = "center" style="border: none;">
+					<img src="\media\logo.png" alt="Logo" width="80%">
+				</td> 								
+				<td colspan="2" bgcolor="#2E5F7F" align = "center" style="border: none;" ><h1>How can light colour affect plant growth?</h1></td> 							
+			</tr>
+			<!-- 2nd Row -->
+			<tr> 
+				<td colspan="2" class="td-heading"><h2>About</h2></td> 							
+			</tr>
+			<!-- 3rd Row -->
+			<tr>
+				<td width="20%" bgcolor="#2E5F7F" style="border-left: none; border-right: none; border-bottom: none; padding: 1px;">
+					<table width="100%">
+					<tr>
+						<td  class="td-odd">
+							<a href="index.html">About</a>
+						</td>
+					</tr>
+					<tr>
+						<td  class="td-even">
+							<a href="page2.html">Processing</a>
+						</td>
+					</tr>
+						<tr>
+							<td  class="td-odd">
+								<a href="page3.html">Results and more</a>
+							</td>
+						</tr>
+						<tr>
+							<td  td  class="td-even">
+								<a href="page4.html">Gallery of photos</a>
+							</td>
+						</tr>
+					</table>
+				</td>
+				<td width="50%" rowspan="6" bgcolor="#ffffff" valign="top">
+					<p>
+                        Research Question: How does light colour affect plant growth - The experiment will be processed with three different colours of light - blue, red, and yellow and a No-light. The experiment is about observing which group of mung beans grow the tallest and faster under each colour or no light.\
+
+                        Introduction: After the experiment, it will be discovered if the hypothesis “If plants are exposed to different colors of light, then their growth will vary, with blue light expected to produce the most growth because, chlorophyll absorbs blue light strongly for photosynthesis” 
+
+						Hypothesis: If plants are exposed to different colors of light, then their growth will vary, with blue light expected to produce the most growth because, chlorophyll absorbs blue light strongly for photosynthesis.</p>
+
+                        Background research: Based on research it was found that some people have already given attempts in this experiment our group is about to process. In their research, they found out that red and blue light is the most effective - the most growth in height. Red light is considered important for photosynthesis and biomass growth, while blue light is essential for a strong, healthy stem and leaves. The experiment also requires yellow light. According again to others research and experimental process, yellow light has promoted metabolism, and has aided in seeding development. 
+                        
+                        Purpose:  The purpose of doing this experiment is to find out which colour-lights helps plants grow taller.
+				</td> 
+				<td rowspan="3" bgcolor="#ffffff" valign = "top" align = "center">
+					<iframe width="100%" src="https://www.canna.com.au/articles/how-does-color-light-effect-plant-growth" title="link for Information" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</td> 	
+			</tr>
+			<!-- 4th Row -->
+			<tr>
+				<td bgcolor="#2E5F7F" style="border: none;"></td>
+			</tr>
+			<!-- 5th Row -->
+			<tr> 
+				<td bgcolor="#2E5F7F" style="border: none;"></td>
+			</tr>
+			<!-- 6th Row -->
+			<tr> 
+				<td bgcolor="#2E5F7F" style="border: none;"></td></td>
+			<td rowspan="3" bgcolor="#ffffff" valign = "top" align = "center">
+				<a href = "https://sensing.konicaminolta.us/us/blog/can-colored-lights-affect-how-plants-grow/" target ="_blank"><img src="\media\spider2.jpg" alt="Logo" width="100%"></a>
+			</td> 	
+			</tr>
+			<!-- 7th Row -->
+			<tr> 
+				<td bgcolor="#2E5F7F" style="border: none;"></td>
+			</tr>
+			<!-- 8th Row -->
+			<tr> 
+				<td bgcolor="#2E5F7F" style="border: none;"></td>
+			</tr>
+			<!-- 9th Row -->
+			<tr> 
+				<td colspan="3" class="footer-td">
+					<p id="datetime"></p>		
+			</tr>
+		</table>
+		<script>
+			// Get current date and time
+			var now = new Date();
+			var datetime = now.toLocaleString();
+
+			// Insert date and time into HTML
+			document.getElementById("datetime").innerHTML = "Created by Hayun Y7 NLCS Jeju, todays local date and time is:  " + datetime;
+		</script>
+	</body>
+	<!------------------------------------------------------------------------->
+</html>
+
+/* styles.css */
+
+body {
+		background-color: #000000;
+}
+
+.myTable {
+		border: 1px solid #ff0000;
+		width: 95%;
+		margin: 0 auto; /* Align center */
+		border-collapse: collapse; /* Remove cellspacing */
+		padding: 5px; /* cellpadding */
+}
+
+h1 {
+		color: #f9fbf9;
+}
+
+h2 {
+		text-align: center;
+		color: #868b8d;
+}
+
+.td-heading {
+		/* Your styles for special td elements */
+		background-color: #40dddd; /* Example background color */
+		text-align: left; /* Example text alignment */
+		padding: 5px; /* Example padding */
+}
+
+.td-odd {
+		/* Your styles for special td elements */
+		background-color: #9f3256; /* Example background color */
+		text-align: left; /* Example text alignment */
+		padding: 1px; /* Example padding */
+}
+
+.td-even {
+		/* Your styles for special td elements */
+		background-color: #8c9cab; /* Example background color */
+		text-align: left; /* Example text alignment */
+		padding: 1px; /* Example padding */
+}
+
+.footer-td {
+		background-color: #b3bac1;
+		font-size: 10px;
+		color: #608caf;
+		font-weight: bold; /* Bold */
+		font-style: italic; /* Italic */
+}
+
+a {
+		color: white; /* Default color */
+		text-decoration: none; /* Remove underline */
+		background-color: transparent; /* Transparent background */
+		transition: background-color 0.5s ease; /* Smooth transition */
+}
+
+a:hover {
+		color: darkgreen; /* Color on hover */
+		background-color: black; /* Background color on hover */
+}
+
+
+

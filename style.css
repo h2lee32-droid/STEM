@@ -1,0 +1,59 @@
+body {
+	background-color: #000000;
+}
+
+.myTable {
+	border: 1px solid #2a8d0a;
+	width: 95%;
+	margin: 0 auto;
+	border-collapse: collapse;
+	padding: 5px;
+}
+
+h1 {
+	color: #f9fbf9;
+}
+
+h2 {
+	text-align: center;
+	color: #868b8d;
+}
+
+.td-heading {
+	background-color: #40dddd;
+	text-align: left;
+	padding: 5px;
+}
+
+.td-odd {
+	background-color: #709f32;
+	text-align: left;
+	padding: 1px;
+}
+
+.td-even {
+	background-color: #8c9cab;
+	text-align: left;
+	padding: 1px;
+}
+
+.footer-td {
+	background-color: #b3bac1;
+	font-size: 10px;
+	color: #608caf;
+	font-weight: bold;
+	font-style: italic;
+}
+
+a {
+	color: white;
+	text-decoration: none;
+	background-color: transparent;
+	transition: background-color 0.5s ease;
+}
+
+/* 👇 THIS is the curly bracket part you asked about */
+a:hover {
+	color: darkgreen;
+	background-color: black;
+}
